@@ -25,7 +25,7 @@
 ![boardsettings](https://imgur.com/f0T292a.png)    
 `You can change the refresh interval for the board, TIME IN SECOND!`    
 ![scoreboardupdate](https://imgur.com/U2gUfQb.png)    
-`Anywhere you can use with {prefix} variable, limitations: only color codes can be translate'(&), plugin placeholders are not working here!`
+`You can use {prefix} variable anywhere, limitations: only color codes can be translated(&), plugin placeholders are not working here!`
 ![prefix](https://imgur.com/8EKy3Ag.png)    
 `If the list contains worlds, which is generated on your server, then in the world nobody can see the board, so it disabled!`    
 ![disableworlds](https://imgur.com/FqMMsGJ.png)    
