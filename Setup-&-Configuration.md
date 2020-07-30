@@ -7,7 +7,7 @@
 ***
 
 ## Setup
-* Download plugin from spigotmc! _**I don't published it on another site!!!**_
+* Download plugin from spigotmc! _**I didn't published it on another site!!!**_
 * Put the plugin into your plugins folder.
 * Restart your server, reload not recommended, because another plugins can be buggy!
 * Check plugins folder and make sure that everything is okay!
