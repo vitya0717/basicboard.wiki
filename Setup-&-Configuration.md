@@ -27,7 +27,7 @@
 ![scoreboardupdate](https://imgur.com/U2gUfQb.png)    
 `You can use {prefix} variable anywhere, limitations: only color codes can be translated(&), plugin placeholders are not working here!`
 ![prefix](https://imgur.com/8EKy3Ag.png)    
-`If the list contains worlds, which is generated on your server, then in the world nobody can see the board, so it disabled!`    
+`The board can be disabled in the worlds specified in the disable-world list.`    
 ![disableworlds](https://imgur.com/FqMMsGJ.png)    
 `Max line: 15`    
 `Max charachter per line: 32`    
