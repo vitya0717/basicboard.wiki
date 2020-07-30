@@ -18,35 +18,17 @@
 ***
 ## Configuration
 
-`If this value is 'false', then the placeholderapi placeholders isn't working, but if that 'true', you can use placeholderapi placeholders`    
-![placeholderapi](https://imgur.com/pIlwor6)
+`If this value is 'false', then the placeholderapi placeholders are not working, but if that 'true', you can use placeholderapi placeholders`    
+![placeholderapi](https://imgur.com/pIlwor6.png)
 
-BoardSettings:
-  enable-board: true
-  #time in second
-  scoreboard-update: 2
-  #You can use prefix at anywhere with {prefix} variable
-  board-prefix: "&7[&aBasic&2Board&7]"
-
-#You can disable board in a specific world!
-disable-worlds:
-  - 'test'
-  - 'exampleworld'
-
-#Scoreboard header
-scoreboard-displayname: '&a&lBasic&2&lBoard'
-
-#At this time you can't animate lines!
-scoreboard:
-  text:
-    - '&f&m+------------------------+'
-    - ''
-    - '&2» &7Welcome, &a{player-name}'
-    - '&r'
-    - '&2» &7Ping: &a{player_ping}'
-    - '&2» &7World: &a{player_world}'
-    - '&r&r'
-    - '&2» &7Online: &a{server_online}&8/&a{server_max_online}'
-    - '&f&f&m+------------------------+'
-
-
+`In this section you can disable scoreboard, so if this 'true', everybody can see the board, but if that 'false', nobody can see the board!`
+![boardsettings](https://imgur.com/f0T292a.png)    
+`You can change the refresh interval for the board, TIME IN SECOND!`    
+![scoreboardupdate](https://imgur.com/U2gUfQb.png)    
+`Anywhere you can use with {prefix} variable, limitations: only color codes can be translate'(&), plugin placeholders are not working here!`
+![prefix](https://imgur.com/8EKy3Ag.png)    
+`If the list contains worlds, which is generated on your server, then in the world nobody can see the board, so it disabled!`    
+![disableworlds](https://imgur.com/FqMMsGJ.png)    
+`Max line: 15`    
+`Max charachter per line: 32`    
+![boardtext](https://imgur.com/tQxB3Ic.png)    
