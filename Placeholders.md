@@ -14,7 +14,7 @@ List of placeholders.
     `{player_kills}`       
     `{player_deaths}`            
     `{player_is_op}`          
-    `{player_item_cursor}`          
+    `{player_item_cursor}`            
     `{player_last_damage}`          
     `{player_location_X}`          
     `{player_location_Y}`          
@@ -31,7 +31,7 @@ List of placeholders.
     `{server_max_online}`        
     `{server_tps}`    
     `{server_max_ram}`    
-    `{server_free_ram}`
+    `{server_free_ram}`    
     `{server_used_ram}`    
 
 * ## World
