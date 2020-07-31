@@ -32,7 +32,7 @@ List of placeholders.
     `{server_tps}`    
     `{server_max_ram}`    
     `{server_free_ram}`
-    `{server_used_ram}`
+    `{server_used_ram}`    
 
 * ## World
 
